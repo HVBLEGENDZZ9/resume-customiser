@@ -1,0 +1,14 @@
+# ResumeGPT LaTeX Editor
+# Python 3.11+
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+
+# OpenAI SDK
+openai>=1.10.0
+
+# File serving
+python-multipart>=0.0.6
+aiofiles>=23.2.1
